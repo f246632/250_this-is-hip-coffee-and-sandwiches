@@ -1,0 +1,26 @@
+{
+  "google_rating": "4.8/5",
+  "total_reviews": "116+",
+  "restaurant_guru_rating": "4.5/5",
+  "tripadvisor_listed": true,
+  "reviews": [
+    {
+      "author": "Restaurant Guru User",
+      "rating": 5,
+      "text": "The sandwiches are lovely (no vegan options for those who care) and different from what everyone else is offering. The prices are the lowest around and the quality is at least as good as anywhere else.",
+      "source": "Restaurant Guru"
+    },
+    {
+      "author": "Berlin Local",
+      "rating": 5,
+      "text": "Very good coffee and very good sandwiches. Opening times are worker friendly (8:40-16:40 and weekends off).",
+      "source": "Restaurant Guru"
+    },
+    {
+      "author": "Regular Customer",
+      "rating": 5,
+      "text": "Good berliner and tasty croissants. Nicely cooked breakfast sandwiches. Prices are absolutely fair - €1–10 per person.",
+      "source": "Restaurant Guru"
+    }
+  ]
+}

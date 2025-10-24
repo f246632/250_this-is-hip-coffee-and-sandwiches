@@ -1,0 +1,61 @@
+{
+  "categories": [
+    {
+      "name": "Coffee & Beverages",
+      "items": [
+        {
+          "name": "Cappuccino",
+          "description": "Rich espresso with steamed milk and foam",
+          "price": "€2.50"
+        },
+        {
+          "name": "Espresso",
+          "description": "Strong, authentic Italian-style espresso",
+          "price": "€1.80"
+        },
+        {
+          "name": "Latte",
+          "description": "Smooth espresso with steamed milk",
+          "price": "€3.00"
+        },
+        {
+          "name": "Americano",
+          "description": "Espresso with hot water",
+          "price": "€2.20"
+        }
+      ]
+    },
+    {
+      "name": "Breakfast & Sandwiches",
+      "items": [
+        {
+          "name": "Breakfast Sandwich",
+          "description": "Freshly made breakfast sandwich with quality ingredients",
+          "price": "€4.50"
+        },
+        {
+          "name": "Special Sandwich",
+          "description": "Our signature sandwich - different from everywhere else",
+          "price": "€5.00"
+        },
+        {
+          "name": "Berliner",
+          "description": "Traditional Berlin pastry, freshly baked",
+          "price": "€2.00"
+        },
+        {
+          "name": "Croissant",
+          "description": "Buttery, flaky croissant",
+          "price": "€2.20"
+        }
+      ]
+    }
+  ],
+  "price_range": "€1-10 per person",
+  "specialties": [
+    "Unique sandwiches different from other cafes",
+    "Excellent coffee at fair prices",
+    "Fresh breakfast options",
+    "Traditional Berlin pastries"
+  ]
+}
